@@ -3,6 +3,14 @@ import { FcDownload } from "react-icons/fc";
 import { Link, NavLink } from "react-router";
 
 const Navbar = () => {
+  //scroll
+  const scrollToAbout = () => {
+    const about = document.getElementById("about");
+    if (about) {
+      about.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   const links = (
     <>
       <li>
@@ -15,8 +23,8 @@ const Navbar = () => {
           Home
         </NavLink>
       </li>
-     
-      <li>
+
+      {/* <li>
         <NavLink
           to="/aboutMe"
           className={({ isActive }) =>
@@ -25,11 +33,27 @@ const Navbar = () => {
         >
           About Me
         </NavLink>
+      </li> */}
+      <li>
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? "text-blue-600 font-bold" : ""
+          }
+        >
+          <button onClick={scrollToAbout}>About Me</button>
+        </NavLink>
+
+        {/* <button
+          onClick={scrollToAbout}
+          className="cursor-pointer font-bold text-gray-700 hover:text-blue-600 "
+        >
+          About Me
+        </button> */}
       </li>
     </>
   );
   return (
-    <div className="bg-gray-300 ">
+    <div className="bg-gray-300 sticky top-0 z-50">
       <div className="w-11/12 mx-auto navbar">
         <div className="navbar-start">
           <div className="dropdown">
@@ -70,7 +94,7 @@ const Navbar = () => {
         </div>
         <div className="navbar-end">
           <button className="btn btn-outline <FaDownload />">
-            Resume <FcDownload size={20}/> 
+            Resume <FcDownload size={20} />
           </button>
         </div>
       </div>

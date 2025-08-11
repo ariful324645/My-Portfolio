@@ -4,10 +4,22 @@ import { Link, NavLink } from "react-router";
 
 const Navbar = () => {
   //scroll
+  const scrollToHome = () => {
+    const home = document.getElementById("home");
+    if (home) {
+      home.scrollIntoView({ behavior: "smooth" });
+    }
+  };
   const scrollToAbout = () => {
     const about = document.getElementById("about");
     if (about) {
       about.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+  const scrollToContact = () => {
+    const contact = document.getElementById("contact");
+    if (contact) {
+      contact.scrollIntoView({ behavior: "smooth" });
     }
   };
 
@@ -15,12 +27,11 @@ const Navbar = () => {
     <>
       <li>
         <NavLink
-          to="/"
           className={({ isActive }) =>
             isActive ? "text-blue-600 font-bold" : ""
           }
         >
-          Home
+          <button onClick={scrollToHome}>Home</button>
         </NavLink>
       </li>
 
@@ -42,13 +53,27 @@ const Navbar = () => {
         >
           <button onClick={scrollToAbout}>About Me</button>
         </NavLink>
+      </li>
 
-        {/* <button
-          onClick={scrollToAbout}
-          className="cursor-pointer font-bold text-gray-700 hover:text-blue-600 "
+      <li>
+        <NavLink
+          to="/projects"
+          className={({ isActive }) =>
+            isActive ? "text-gray-600 font-bold" : "text-blue-600 font-bold"
+          }
         >
-          About Me
-        </button> */}
+          <button>Projects</button>
+        </NavLink>
+      </li>
+
+      <li>
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? "text-blue-600 font-bold" : ""
+          }
+        >
+          <button onClick={scrollToContact}>Contact</button>
+        </NavLink>
       </li>
     </>
   );

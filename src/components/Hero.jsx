@@ -6,7 +6,7 @@ import { NavLink } from "react-router";
 
 const Hero = () => {
   return (
-    <div className="w-11/12 mx-auto mt-4 ">
+    <div id="home" className="w-11/12 mx-auto mt-4 ">
       <div className="hero  bg-blue-100 min-h-screen rounded-2xl">
         <div className="hero-content flex gap-38 flex-col lg:flex-row-reverse">
           <div className="border-4 border-gray-300 rounded-full p-5">
@@ -27,18 +27,18 @@ const Hero = () => {
               modern technologies.
             </p>
             <div className="flex gap-3 mb-5">
-              <NavLink>
+              <NavLink to="https://www.linkedin.com/in/md-ariful-developer/">
                 <span>
                   {" "}
                   <AiFillLinkedin size={26} />
                 </span>
               </NavLink>
-              <NavLink>
+              <NavLink to="https://github.com/ariful324645">
                 <span>
                   <FaGithub size={24} />
                 </span>
               </NavLink>
-              <NavLink>
+              <NavLink to="https://www.facebook.com/Arifulvhatgaon">
                 {" "}
                 <span>
                   <FaFacebook size={24} />

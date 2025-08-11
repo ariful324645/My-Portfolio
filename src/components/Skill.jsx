@@ -7,12 +7,15 @@ const skills = [
   "JavaScript",
   "React",
   "firebase",
-  "MongoDB",
+  "UI Design",
 ];
 
 const Skill = () => {
   return (
-    <div className="w-11/12  bg-white rounded-xl shadow-lg border border-indigo-300 mx-auto mt-10 ">
+    <div
+     
+      className="w-11/12  bg-white rounded-xl shadow-lg border border-indigo-300 mx-auto mt-10 "
+    >
       <h1 className="text-2xl font-bold text-indigo-600 text-center mt-6 mb-3">
         Skills
       </h1>

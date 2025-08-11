@@ -9,7 +9,7 @@ const AboutMe = () => {
       <h1 className="text-2xl font-bold text-indigo-600 text-center mb-6">
         About Me
       </h1>
-      <p className="text-gray-700 text-lg leading-relaxed">
+      <p className="text-gray-600 text-lg leading-relaxed">
         I am{" "}
         <span className="font-semibold text-indigo-500">Md Ariful Islam</span>,
         a Front-End Developer. I became interested in programming when I saw an

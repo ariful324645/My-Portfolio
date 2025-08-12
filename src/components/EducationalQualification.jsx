@@ -2,9 +2,9 @@ import React from "react";
 
 const EducationalQualification = () => {
   return (
-    <div className="w-11/12  bg-white rounded-xl shadow-lg border border-indigo-300 mx-auto mt-10 ">
+    <div className="w-11/12  bg-white rounded-xl shadow-lg border border-indigo-300 mx-auto mt-10   ">
       {/* Single Card for All Education */}
-      <div className="card bg-base-100 rounded-xl shadow-lg p-3 px-6 space-y-6">
+      <div className="card  rounded-xl shadow-lg p-3 px-6 space-y-6">
         {/* HSC Section */}
         <h1 className="text-2xl font-bold text-indigo-600 mt-6 mb-6">
           Educational Qualification

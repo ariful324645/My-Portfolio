@@ -3,8 +3,12 @@ import { AiFillLinkedin } from "react-icons/ai";
 import { FaFacebook, FaGithub, FaTwitter } from "react-icons/fa";
 import { FcDownload } from "react-icons/fc";
 import { NavLink } from "react-router";
+import { toast, ToastContainer } from "react-toastify";
 
 const Hero = () => {
+  const handleDownloadResume = () => {
+   toast.info("Resume is comming soon")
+  };
   return (
     <div id="home" className="w-11/12 mx-auto mt-4 ">
       <div className="hero  bg-blue-100 min-h-screen rounded-2xl">
@@ -45,9 +49,13 @@ const Hero = () => {
                 </span>
               </NavLink>
             </div>
-            <button className="btn btn-outline <FaDownload />">
+            <button
+              onClick={handleDownloadResume}
+              className="btn btn-outline <FaDownload />"
+            >
               Resume <FcDownload size={20} />
             </button>
+            <ToastContainer />
           </div>
         </div>
       </div>

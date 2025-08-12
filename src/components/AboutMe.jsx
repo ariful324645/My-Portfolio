@@ -4,7 +4,7 @@ const AboutMe = () => {
   return (
     <div
       id="about"
-      className="w-11/12  mx-auto bg-white rounded-xl shadow-lg border border-indigo-300 p-8 mt-10"
+      className="w-11/12  mx-auto bg-white rounded-xl shadow-lg border border-indigo-300 p-8  mt-10"
     >
       <h1 className="text-2xl font-bold text-indigo-600 text-center mb-6">
         About Me

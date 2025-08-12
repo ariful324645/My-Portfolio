@@ -8,7 +8,7 @@ const RootLayout = () => {
     <div className="bg-gradient-to-br from-[#F4F9FF] via-[#E4F0FF] to-[#F9F9FF] ">
       <Navbar></Navbar>
       <Outlet></Outlet>
-      <Footer></Footer>
+      {/* <Footer></Footer> */}
     </div>
   );
 };

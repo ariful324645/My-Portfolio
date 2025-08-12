@@ -5,35 +5,50 @@ const projects = [
   {
     id: 1,
     name: "Roommate Finder",
-    image: "https://via.placeholder.com/400x250?text=Roommate+Finder",
-    techStack: ["React", "Tailwind", "Firebase", "MongoDB"],
-    description: "A platform to connect people looking for roommates.",
-    liveLink: "https://example.com/roommate-finder",
-    githubLink: "https://github.com/username/roommate-finder-client",
-    challenges: "Integrating map APIs and handling real-time chat.",
-    futurePlans: "Add video call feature for virtual room tours.",
+    image: "https://i.ibb.co.com/d0XRsw2w/10pic.png",
+    techStack: ["React", "JavaScript", "Tailwind", "Firebase", "MongoDB"],
+    description:
+      "A responsive React-based platform where users can browse, add, and manage roommate listings with authentication and a modern UI. The platform offers secure login, dynamic filtering options, and detailed profile pages to help users find compatible roommates based on location, budget, and lifestyle preferences. It ensures smooth navigation across devices and provides a seamless user experience through real-time updates and intuitive design.",
+    liveLink: "https://roommate-finder-30752.web.app/",
+    githubLink: "https://github.com/ariful324645/Assaignment10",
+    challenges:
+      "Preventing users from liking their own posts, keeping private routes accessible after reload, and designing a unique responsive UI.",
+    futurePlans:
+      "Add filters and search, show real-time like updates, improve dark/light theme toggle.",
   },
   {
     id: 2,
-    name: "Career Code",
-    image: "https://via.placeholder.com/400x250?text=Career+Code",
-    techStack: ["React", "Node.js", "Express", "MongoDB"],
-    description: "A job portal for employers and job seekers.",
-    liveLink: "https://example.com/career-code",
-    githubLink: "https://github.com/username/career-code-client",
-    challenges: "Implementing secure payments and role-based access.",
-    futurePlans: "Mobile app version for job seekers.",
+    name: "Volunteer Management",
+    image: "https://i.ibb.co.com/rKGSKf4J/11pic.png",
+    techStack: ["React", "Tailwind CSS", "React", "MongoDB", "Firebase"],
+    description:
+      "A platform where users can create and manage volunteer need posts, join as volunteers, and track requests with secure authentication and responsive design. VolunteerConnect is a comprehensive volunteer management website that simplifies coordination and fosters community engagement.",
+    liveLink: "https://volunteer-management-d715f.web.app",
+    githubLink: "https://github.com/ariful324645/Assaignment11",
+    challenges:
+      "Implementing JWT-based private routes, managing real-time volunteer count updates, and ensuring smooth CRUD operations with proper toast notifications.",
+    futurePlans:
+      "Add real-time chat, push notifications, advanced search filters, and multi-language support.",
   },
   {
     id: 3,
-    name: "Parcel Delivery",
-    image: "https://via.placeholder.com/400x250?text=Parcel+Delivery",
-    techStack: ["React", "Leaflet", "Tailwind"],
-    description: "Parcel delivery tracking system for Bangladesh.",
-    liveLink: "https://example.com/parcel-delivery",
-    githubLink: "https://github.com/username/parcel-delivery-client",
-    challenges: "Mapping 64 districts with accurate geolocation.",
-    futurePlans: "Real-time parcel tracking with live map.",
+    name: "AppOrbit",
+    image: "https://i.ibb.co.com/y1Z62g8/12pic.png",
+    techStack: [
+      "React.js",
+      "Firebase ",
+      "Stripe",
+      "Tailwind CSS",
+      "javascript",
+    ],
+    description:
+      "A dynamic React-based platform that allows users to discover, submit, and review tech products. It features secure authentication, role-based access, interactive voting, and a responsive, user-friendly interface designed to enhance user engagement.",
+    liveLink: "https://coffee-store-app-4b798.web.app/",
+    githubLink: "https://github.com/ariful324645/Assaignment12",
+    challenges:
+      "Implementing role-based UI rendering and smooth payment integration with Stripe while maintaining state consistency.",
+    futurePlans:
+      "Enhance product filtering, add real-time notifications, and improve UI animations.",
   },
 ];
 
@@ -58,7 +73,7 @@ const ProjectDetails = () => {
         alt={project.name}
         className="w-full max-w-3xl mx-auto rounded shadow-lg"
       />
-      <h2 className="text-3xl font-bold mt-6">{project.name}</h2>
+      <h2 className="text-2xl font-bold mt-6">{project.name}</h2>
       <p className="mt-4">{project.description}</p>
       <h3 className="mt-6 font-bold">Technology Stack:</h3>
       <ul className="list-disc list-inside">

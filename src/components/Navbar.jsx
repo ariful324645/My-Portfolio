@@ -1,8 +1,12 @@
 import React from "react";
 import { FcDownload } from "react-icons/fc";
 import { Link, NavLink } from "react-router";
+import { toast } from "react-toastify";
 
 const Navbar = () => {
+   const handleDownloadResume = () => {
+     toast.info("Resume is comming soon")
+    };
   //scroll
   const scrollToHome = () => {
     const home = document.getElementById("home");
@@ -118,7 +122,7 @@ const Navbar = () => {
           <ul className="menu menu-horizontal px-1">{links}</ul>
         </div>
         <div className="navbar-end">
-          <button className="btn btn-outline <FaDownload />">
+          <button onClick={handleDownloadResume} className="btn btn-outline <FaDownload />">
             Resume <FcDownload size={20} />
           </button>
         </div>

@@ -12,3 +12,9 @@
   }
 }
 
+
+
+.Toastify__toast-container {
+  z-index: 99999 !important; /* much higher than navbar's z-index */
+  top: 80px !important;      /* push toast down below navbar height */
+}
